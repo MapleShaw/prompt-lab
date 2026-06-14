@@ -130,7 +130,6 @@ node prompt-lab/scripts/archive_incoming_batch.mjs <batch-dir> <inbox-item-id> [
 
 ## More Documentation
 
-- [Open-source guide](OPEN_SOURCE_GUIDE.md)
 - [Idea-to-image request flow](IDEA_TO_IMAGE.md)
 - [Scene taxonomy](SCENES.md)
 - [Diversity rules](DIVERSITY.md)

@@ -1,5 +1,7 @@
 # Prompt Lab
 
+[中文说明](README.zh-CN.md)
+
 Prompt Lab is a local, file-based workflow for running repeatable AI image prompt experiments.
 
 It helps you keep prompts, generated images, feedback, reference material, and iteration notes in one auditable loop instead of scattering them across chat history and download folders.
@@ -72,7 +74,6 @@ http://127.0.0.1:4173/
 
 Start here:
 
-- [Prompt Lab open-source guide](prompt-lab/OPEN_SOURCE_GUIDE.md)
 - [Prompt Lab app README](prompt-lab/README.md)
 - [Idea-to-image request flow](prompt-lab/IDEA_TO_IMAGE.md)
 - [Scene taxonomy](prompt-lab/SCENES.md)
