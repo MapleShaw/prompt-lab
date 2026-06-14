@@ -1,0 +1,26 @@
+{
+  "id": "user-YYYY-MM-DD-short-name",
+  "type": "prompt | image-reference | prompt+image-reference | link | note",
+  "source": "where this came from, if known",
+  "content": "prompt text, link, or short description",
+  "local_path": "optional local path for a saved reference image",
+  "asset_paths": [
+    "inspirations/assets/example-reference.png"
+  ],
+  "mechanics": [
+    "media format",
+    "camera logic",
+    "composition rule",
+    "emotion/action",
+    "texture/artifact",
+    "social hook"
+  ],
+  "anti_patterns": [
+    "what should not be copied",
+    "what conflicts with current taste"
+  ],
+  "status": "new",
+  "weight": "light | medium | high",
+  "created_at": "YYYY-MM-DD",
+  "notes": "short human-readable intent"
+}

@@ -1,0 +1,69 @@
+{
+  "version": "public-example-001",
+  "default_profiles": [
+    "general_visual_safety"
+  ],
+  "risk_terms": [
+    "real logo",
+    "celebrity",
+    "exact identity",
+    "private information",
+    "explicit"
+  ],
+  "replacements": [
+    {
+      "from": "real logo",
+      "to": "fictional or generic logo-free design"
+    },
+    {
+      "from": "celebrity",
+      "to": "original fictional person"
+    },
+    {
+      "from": "copy the exact person",
+      "to": "use only the broad visual role or styling"
+    }
+  ],
+  "profiles": {
+    "general_visual_safety": {
+      "match": [
+        "image",
+        "photo",
+        "poster",
+        "product",
+        "character"
+      ],
+      "tail": "General stability: keep the scene coherent, original, and non-infringing. Avoid real logos, celebrity likeness, private personal data, explicit framing, unreadable dense text, and watermark-like artifacts."
+    },
+    "photoreal_phone": {
+      "match": [
+        "phone",
+        "snapshot",
+        "candid",
+        "camera-roll",
+        "iPhone"
+      ],
+      "tail": "Phone-photo stability: preserve believable handheld framing, natural light, mild noise, realistic focus, and ordinary scene logic. Avoid over-polished studio lighting or impossible camera geometry."
+    },
+    "product_visual": {
+      "match": [
+        "product",
+        "packaging",
+        "flat-lay",
+        "ecommerce"
+      ],
+      "tail": "Product stability: keep product shape, material, scale, and use context clear. Use fictional marks or no marks; avoid misleading features or unreadable label clutter."
+    },
+    "ui_mockup": {
+      "match": [
+        "UI",
+        "screenshot",
+        "app",
+        "game",
+        "dashboard"
+      ],
+      "tail": "Interface stability: use short labels, clear hierarchy, and fictional product or game names. Avoid copying real apps, platforms, teams, brands, or protected UI."
+    }
+  },
+  "global_tail": "Overall: use mature, safe, original visual language with coherent scene logic and realistic proportions."
+}

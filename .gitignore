@@ -1,0 +1,50 @@
+# macOS / editor noise
+.DS_Store
+*.swp
+*.swo
+
+# Dependencies and local runtime state
+node_modules/
+.env
+.env.*
+!.env.example
+
+# Generated Prompt Lab artifacts
+prompt-lab/gallery.html
+prompt-lab/history.json
+prompt-lab/studio_queue.json
+prompt-lab/outputs/*
+!prompt-lab/outputs/.gitkeep
+
+# Private feedback and taste memory
+prompt-lab/feedback.json
+prompt-lab/gallery_feedback.json
+prompt-lab/PROJECT.md
+prompt-lab/HANDOFF.md
+prompt-lab/CURRENT_HANDOFF_*.md
+prompt-lab/OPEN_SOURCE_GUIDE.md
+prompt-lab/ITERATION.md
+prompt-lab/AUTOMATION.md
+prompt-lab/DIRECTION_FACTORS.md
+prompt-lab/REFERENCE_REGISTRY.md
+
+# Private prompt/data configs. Publish the .example.json files instead.
+prompt-lab/prompt_pool.json
+prompt-lab/prompt_polish_rules.json
+prompt-lab/studio_presets.json
+
+# Private inspiration material and archived references
+prompt-lab/inspirations/inbox.json
+prompt-lab/inspirations/assets/*
+!prompt-lab/inspirations/assets/.gitkeep
+prompt-lab/inspirations/incoming/*
+!prompt-lab/inspirations/incoming/README.md
+prompt-lab/inspirations/PERTURBATION.md
+prompt-lab/inspirations/PERTURBATION_REVIEW_*.md
+
+# Private/internal content drafts
+automations/
+prompt-lab/social/
+prompt-lab/99*.md
+prompt-lab/AI_STUDIO.md
+prompt-lab/VIDEO_PIPELINE.md

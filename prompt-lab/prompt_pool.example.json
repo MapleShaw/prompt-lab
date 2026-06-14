@@ -1,0 +1,89 @@
+{
+  "project": "prompt-lab-example",
+  "notes": [
+    "Public-safe starter prompt pool for Prompt Lab.",
+    "Replace these examples with your own scene packs after cloning.",
+    "Keep prompts original; avoid real logos, private identity copying, and sensitive personal data."
+  ],
+  "source_patterns": [
+    "Use repeatable visual mechanics instead of copying external prompts verbatim.",
+    "Describe camera, lighting, scene logic, and output use case clearly."
+  ],
+  "subject": [
+    "an adult creator in practical city clothes",
+    "a small independent product on a desk",
+    "an original fictional character with a clear silhouette",
+    "a cozy workspace object arrangement"
+  ],
+  "scenario_packs": [
+    {
+      "name": "city-rain-phone-photo",
+      "scene_id": "lifestyle-social-content",
+      "categories": [
+        "camera-roll-life",
+        "rainy-city"
+      ],
+      "perspective": "a handheld phone snapshot from a friend standing across the street",
+      "scene": "a rainy city corner with reflections on the pavement, generic storefront light, and no readable brand signs",
+      "action": "pausing under an umbrella while checking a map on a phone",
+      "camera": "vertical phone photo, mild motion blur, natural low-light noise, imperfect crop",
+      "style": "believable everyday social content, grounded details, no studio polish"
+    },
+    {
+      "name": "product-desk-flat-lay",
+      "scene_id": "ecommerce-product",
+      "categories": [
+        "product-hero",
+        "flat-lay"
+      ],
+      "perspective": "overhead product flat-lay with a clean editorial grid",
+      "scene": "a neutral desk surface with one fictional product, packaging mockup, material swatches, and small props",
+      "action": "the product is arranged for a simple marketplace thumbnail and feature preview",
+      "camera": "sharp overhead product photography, soft side light, realistic shadows",
+      "style": "clean product hierarchy, short symbolic labels only, no real logos"
+    },
+    {
+      "name": "game-ui-mock-screenshot",
+      "scene_id": "game-interactive",
+      "categories": [
+        "gameplay-screenshot-mock",
+        "original-fictional-ip"
+      ],
+      "perspective": "a believable gameplay screenshot with a compact HUD",
+      "scene": "an original cozy adventure game environment with a small quest prompt and simple inventory icons",
+      "action": "the player character is approaching a glowing object while a short choice prompt appears",
+      "camera": "third-person game camera, readable UI hierarchy, no real game names or platform UI",
+      "style": "fictional playable screenshot, clear first-glance premise, short text only"
+    }
+  ],
+  "mood": [
+    "quiet and practical",
+    "warm and documentary",
+    "clean and commercial",
+    "playful but believable"
+  ],
+  "avoid": [
+    "real logos or trademarks",
+    "celebrity likeness",
+    "private personal data",
+    "dense unreadable text",
+    "explicit or unsafe framing"
+  ],
+  "dedupe_rules": {
+    "recent_window": 5
+  },
+  "diversity_axes": {
+    "location": [
+      "city street",
+      "home desk",
+      "studio table",
+      "fictional game world"
+    ],
+    "format": [
+      "phone snapshot",
+      "product flat-lay",
+      "game screenshot",
+      "editorial poster"
+    ]
+  }
+}

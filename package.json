@@ -1,0 +1,18 @@
+{
+  "name": "prompt-lab",
+  "version": "0.1.0",
+  "private": false,
+  "type": "module",
+  "description": "A local, file-based workflow for repeatable AI image prompt experiments.",
+  "scripts": {
+    "compose": "node prompt-lab/scripts/compose_prompts.mjs 3 explore",
+    "compose:focus": "node prompt-lab/scripts/compose_prompts.mjs 5 focus",
+    "gallery:build": "node prompt-lab/scripts/build_gallery.mjs",
+    "gallery:serve": "node prompt-lab/scripts/gallery_server.mjs",
+    "smoke": "node prompt-lab/scripts/smoke_check.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT"
+}

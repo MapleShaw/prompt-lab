@@ -1,0 +1,24 @@
+{
+  "id": "user-YYYY-MM-DD-short-description",
+  "type": "note",
+  "source": "User note or public inspiration source",
+  "content": "Describe the useful idea in neutral language.",
+  "asset_paths": [],
+  "video_paths": [],
+  "mechanics": [
+    "media format",
+    "camera or layout logic",
+    "composition rule"
+  ],
+  "anti_patterns": [
+    "do not copy real logos",
+    "do not copy exact identity",
+    "do not include private data"
+  ],
+  "status": "new",
+  "weight": "light",
+  "scene_id": "lifestyle-social-content",
+  "categories": [],
+  "created_at": "YYYY-MM-DD",
+  "notes": ""
+}

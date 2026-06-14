@@ -1,0 +1,75 @@
+{
+  "run_id": "YYYY-MM-DD-NNN",
+  "date": "YYYY-MM-DD",
+  "mode": "idea-to-image",
+  "scene_id": "lifestyle-social-content",
+  "title": "Short human-readable run title",
+  "status": "generated",
+  "user_idea": "User's natural-language request goes here.",
+  "reference_strategy": {
+    "has_reference": true,
+    "references": [
+      {
+        "source": "attached image or local path",
+        "role": "identity-reference",
+        "preserve": [
+          "overall facial impression",
+          "hair style/color",
+          "general vibe"
+        ],
+        "may_change": [
+          "setting",
+          "pose",
+          "outfit if the user did not request preserving it"
+        ],
+        "do_not_copy": [
+          "unsafe cues",
+          "logos",
+          "private/sensitive attributes",
+          "exact background unless requested"
+        ]
+      }
+    ]
+  },
+  "scene_decision": {
+    "primary_scene": "lifestyle-social-content",
+    "secondary_scenes": [],
+    "categories": [
+      "candid-phone-photo",
+      "night-convenience-store",
+      "friend-snapshot"
+    ],
+    "reasoning": "Why this scene/category was selected."
+  },
+  "taste_memory_used": [
+    "natural phone-photo realism",
+    "believable scene logic",
+    "candid motion",
+    "foreground glass/plastic/flash artifacts",
+    "avoid over-polished AI beauty shot"
+  ],
+  "prompt_generation_notes": [
+    "Converted the idea into a complete internal prompt.",
+    "Reference used as identity/vibe, not exact background or outfit copy."
+  ],
+  "prompts": [
+    {
+      "id": "YYYY-MM-DD-NNN-1",
+      "label": "Generated prompt label",
+      "scene_id": "lifestyle-social-content",
+      "categories": [
+        "candid-phone-photo"
+      ],
+      "prompt": "Internal generated prompt text.",
+      "image_output": "outputs/YYYY-MM-DD-NNN-1.png"
+    }
+  ],
+  "image_outputs": [
+    "outputs/YYYY-MM-DD-NNN-1.png"
+  ],
+  "review_questions": [
+    "Did this match the user's idea?",
+    "Was the reference used correctly?",
+    "Does it fit the scene taste?"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "updated_at": null,
+  "preference_summary": {
+    "generation_bias": {
+      "increase": [],
+      "decrease": []
+    }
+  },
+  "ratings": [],
+  "notes": [],
+  "run_log": [],
+  "automation_runs": [],
+  "recent_runs": []
+}

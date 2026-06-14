@@ -1,0 +1,60 @@
+{
+  "title": "AI Photo Studio",
+  "summary": "Public-safe reusable photo-set mode: actor/reference role + scene + wardrobe + camera profile + photographic archetype.",
+  "actor_refs": [
+    {
+      "id": "example-actor-001",
+      "label": "Example fictional creator",
+      "path": "",
+      "use": "Use a user-provided or generated fictional reference image."
+    }
+  ],
+  "scene_presets": [
+    "city street at dusk",
+    "home workspace",
+    "small product desk setup",
+    "generic studio portrait",
+    "outdoor travel corner"
+  ],
+  "beauty_controls": [
+    "natural",
+    "light retouch",
+    "editorial polish"
+  ],
+  "wardrobe_presets": [
+    "casual city layers",
+    "simple creator outfit",
+    "minimal product-styling wardrobe",
+    "neutral studio look"
+  ],
+  "camera_profiles": [
+    "phone daily snapshot",
+    "disposable flash camera",
+    "warm portrait film",
+    "high-ISO black-and-white",
+    "medium-format editorial"
+  ],
+  "photographic_archetypes": [
+    "documentary handheld realism",
+    "soft natural daylight portrait",
+    "clean product/editorial setup",
+    "direct-flash social snapshot"
+  ],
+  "run_modes": [
+    {
+      "id": "quick-set",
+      "label": "Quick set",
+      "description": "Use one reference role and one scene/camera combination to generate a small prompt set."
+    },
+    {
+      "id": "random-scout",
+      "label": "Random scout",
+      "description": "Randomize scene, camera, and archetype to discover a new visual direction."
+    },
+    {
+      "id": "continue-look",
+      "label": "Continue look",
+      "description": "Keep the same reference role and camera language while changing pose, location, or wardrobe."
+    }
+  ]
+}
